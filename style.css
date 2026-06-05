@@ -596,6 +596,10 @@ body {
     border-left: 4px solid var(--error);
 }
 
+.toast.toast-info {
+    border-left: 4px solid #3b82f6;
+}
+
 .toast-icon {
     font-size: 1.125rem;
 }
@@ -606,6 +610,54 @@ body {
 
 .toast-error .toast-icon {
     color: var(--error);
+}
+
+.toast-info .toast-icon {
+    color: #60a5fa;
+}
+
+/* Shake animation — fires when wrong password is entered */
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    15%       { transform: translateX(-6px); }
+    30%       { transform: translateX(6px); }
+    45%       { transform: translateX(-5px); }
+    60%       { transform: translateX(5px); }
+    75%       { transform: translateX(-3px); }
+    90%       { transform: translateX(3px); }
+}
+
+.input-group.shake {
+    animation: shake 0.5s cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
+}
+
+/* Prototype credentials hint box */
+.credentials-hint {
+    margin-top: 20px;
+    padding: 12px 16px;
+    background: rgba(59, 130, 246, 0.07);
+    border: 1px solid rgba(59, 130, 246, 0.2);
+    border-radius: var(--border-radius-md);
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+.credentials-hint strong {
+    display: block;
+    color: #60a5fa;
+    margin-bottom: 6px;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.credentials-hint code {
+    font-family: 'Courier New', monospace;
+    color: #c084fc;
+    background: rgba(192, 132, 252, 0.1);
+    padding: 1px 5px;
+    border-radius: 4px;
 }
 
 .toast-content {
