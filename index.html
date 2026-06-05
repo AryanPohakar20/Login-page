@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Login Portal</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Animated Shapes -->
+    <div class="bg-blur-container">
+        <div class="blur-shape shape-1"></div>
+        <div class="blur-shape shape-2"></div>
+        <div class="blur-shape shape-3"></div>
+    </div>
+
+    <!-- Main Login Wrapper -->
+    <div class="login-wrapper">
+        <div class="login-card">
+            <!-- Header Section -->
+            <div class="card-header">
+                <div class="logo">
+                    <i class="fa-solid fa-bolt"></i>
+                    <span>ApexPortal</span>
+                </div>
+                <h1>Welcome Back</h1>
+                <p class="subtitle">Please enter your details to sign in</p>
+            </div>
+
+            <!-- Social Logins -->
+            <div class="social-login">
+                <button type="button" class="btn-social" id="btn-google">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google Logo">
+                    <span>Google</span>
+                </button>
+                <button type="button" class="btn-social" id="btn-github">
+                    <i class="fa-brands fa-github"></i>
+                    <span>GitHub</span>
+                </button>
+            </div>
+
+            <!-- Divider -->
+            <div class="divider">
+                <span>or email login</span>
+            </div>
+
+            <!-- Form -->
+            <form id="login-form" novalidate>
+                <!-- Email Group -->
+                <div class="input-group" id="group-email">
+                    <label for="email">Email Address</label>
+                    <div class="input-field-wrapper">
+                        <span class="input-icon"><i class="fa-regular fa-envelope"></i></span>
+                        <input type="email" id="email" placeholder="name@company.com" required autocomplete="email">
+                        <span class="validation-status"><i class="fa-solid fa-circle-check"></i></span>
+                    </div>
+                    <span class="error-text" id="email-error">Please enter a valid email address</span>
+                </div>
+
+                <!-- Password Group -->
+                <div class="input-group" id="group-password">
+                    <div class="password-label-row">
+                        <label for="password">Password</label>
+                        <a href="#" class="forgot-link">Forgot password?</a>
+                    </div>
+                    <div class="input-field-wrapper">
+                        <span class="input-icon"><i class="fa-regular fa-lock"></i></span>
+                        <input type="password" id="password" placeholder="••••••••" required>
+                        <button type="button" class="password-toggle" id="password-toggle" aria-label="Toggle password visibility">
+                            <i class="fa-regular fa-eye"></i>
+                        </button>
+                    </div>
+                    <span class="error-text" id="password-error">Password must be at least 8 characters</span>
+                </div>
+
+                <!-- Remember Me & Checkbox -->
+                <div class="form-options">
+                    <label class="checkbox-container">
+                        <input type="checkbox" id="remember-me">
+                        <span class="checkmark"></span>
+                        <span class="label-text">Keep me logged in</span>
+                    </label>
+                </div>
+
+                <!-- Submit Button -->
+                <button type="submit" class="btn-submit" id="btn-submit">
+                    <span>Sign In</span>
+                    <i class="fa-solid fa-arrow-right-long"></i>
+                </button>
+            </form>
+
+            <!-- Footer -->
+            <div class="card-footer">
+                <p>New to ApexPortal? <a href="#" class="signup-link">Create an account</a></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
